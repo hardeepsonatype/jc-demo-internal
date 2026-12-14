@@ -30,7 +30,7 @@ name: Sonatype Guide - Agent P
 on:
   schedule:
     # Runs once a day. Change it to any schedule preferred.
-    - cron: '56 7 * * *'
+    - cron: '14 13 * * *'
   workflow_dispatch:
     inputs:
       verbose:
